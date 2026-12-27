@@ -39,3 +39,7 @@ No build tools or dependencies are required.
 
 ## Notes
 This is a starter project inspired by the structure and personal tone of your previous MAISHA page, not a pixel-for-pixel copy. It intentionally uses photo placeholders because the original personal photo files were not provided as downloadable assets here.
+
+
+
+಄ ˙⋆✮
