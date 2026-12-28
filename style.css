@@ -7,9 +7,86 @@
 .orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55}.orb-a{width:38vw;height:38vw;background:#f5d9f0;top:12%;left:-18%;filter:blur(60px)}.orb-b{width:40vw;height:40vw;background:#ddd5fa;right:-20%;top:36%;filter:blur(70px)}.orb-c{width:30vw;height:30vw;background:#fff0db;left:35%;bottom:-20%;filter:blur(70px)}
 .sky-cloud,.hero-cloud{position:absolute;width:220px;height:70px;border-radius:100px;background:rgba(255,255,255,.52);filter:blur(1px)}.sky-cloud:before,.sky-cloud:after,.hero-cloud:before,.hero-cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}.sky-cloud:before,.hero-cloud:before{width:100px;height:100px;left:30px;top:-43px}.sky-cloud:after,.hero-cloud:after{width:130px;height:130px;right:24px;top:-65px}.cloud-one{top:20%;left:-90px;transform:scale(.8)}.cloud-two{right:-80px;top:64%;transform:scale(1.2)}
 .sparkle-field{position:absolute;inset:0;pointer-events:none}.sparkle{position:absolute;color:#c5a8dc;opacity:.65;animation:twinkle 4s ease-in-out infinite}.sparkle:nth-child(3n){animation-delay:1.4s}.sparkle:nth-child(4n){animation-delay:2.3s}
+
 .topbar{height:76px;padding:0 6vw;display:flex;align-items:center;justify-content:space-between;position:absolute;top:0;width:100%;z-index:5}.wordmark{text-decoration:none;color:#8c779f;font-family:var(--serif);font-style:italic;font-size:15px;letter-spacing:.04em}.tiny-star{color:#c59acb;padding:0 7px}.sound-toggle{border:1px solid #e9d8ed;background:#ffffff80;color:#8b789b;border-radius:30px;padding:9px 15px;display:flex;gap:8px;align-items:center;font-size:11px;letter-spacing:.08em;cursor:pointer;backdrop-filter:blur(10px)}.sound-icon{font-size:16px}
+
 .section{position:relative;padding:120px 7vw}.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:140px;overflow:hidden}.hero-kicker,.section-label{font-size:10px;letter-spacing:.24em;color:#a38db4;font-weight:700}.hero-kicker{display:flex;align-items:center;gap:12px}.hero-kicker span{width:28px;height:1px;background:#d5b9dc}.eyebrow,.small-overline{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:#aa92b7;margin:25px 0 12px}.hero h1{font:500 clamp(64px,10vw,132px)/.98 var(--serif);letter-spacing:-.055em;margin:0;color:#675477;position:relative;z-index:1}.hero h1 em,.section h2 em{font-weight:500;color:#c28fbd}.hero-copy{font:16px/1.9 var(--serif);color:#8c7b9b;margin:26px 0 30px;position:relative;z-index:1}.primary-button{border:0;border-radius:99px;background:linear-gradient(120deg,#d9c4f0,#f1cce5);color:#5f4b70;padding:15px 24px;box-shadow:0 12px 35px #cdb5df55,inset 0 1px #ffffffb8;cursor:pointer;font-size:12px;letter-spacing:.04em;transition:transform .3s,box-shadow .3s;position:relative;z-index:1}.primary-button span{margin-left:14px;font-size:16px}.primary-button:hover{transform:translateY(-3px);box-shadow:0 16px 38px #c6a7db77}.hero-footnote{font-size:9px;letter-spacing:.15em;color:#b29cbb;margin-top:28px}.hero-footnote span{color:#d4a9cc;padding:0 7px}.hero-art{position:absolute;inset:0;pointer-events:none;z-index:0}.moon{position:absolute;width:160px;height:160px;border-radius:50%;background:linear-gradient(135deg,#fff9f2,#f1d9ee);box-shadow:0 0 70px #f1d8edaa;top:20%;right:14%;opacity:.78}.orbit{position:absolute;border:1px solid #d8c4e4;opacity:.4;border-radius:50%;transform:rotate(-24deg)}.orbit-one{width:290px;height:95px;top:24%;right:9%}.orbit-two{width:340px;height:120px;top:22%;right:7%;transform:rotate(32deg)}.floating-heart{position:absolute;color:#c89fc7;font-size:28px;animation:float 6s ease-in-out infinite}.heart-one{left:17%;top:32%}.heart-two{right:19%;bottom:28%;font-size:24px}.hero-cloud{background:#fff9ff9c;bottom:12%;width:250px}.hero-cloud-left{left:-70px;transform:scale(1.2)}.hero-cloud-right{right:-80px;bottom:19%;transform:scale(.9)}.tiny-flower{position:absolute;color:#d5acd2;font-size:32px}.flower-one{left:12%;bottom:24%}.flower-two{right:12%;top:40%;font-size:24px}.scroll-cue{position:absolute;bottom:25px;font-size:9px;letter-spacing:.2em;color:#aa96b7}.scroll-cue span{display:block;font-size:17px;margin-top:8px;animation:bob 2s infinite}
 .intro{padding-top:80px;padding-bottom:120px;text-align:center}.intro-card{max-width:760px;margin:36px auto 0;padding:70px 8%;border:1px solid #eadbed;background:#ffffff8a;box-shadow:0 25px 80px #bda8d21c;border-radius:4px;position:relative;backdrop-filter:blur(12px)}.intro-spark{font-size:28px;color:#c99fc8}.intro-card .small-overline{margin-top:18px}.section h2{font:500 clamp(38px,5vw,64px)/1.14 var(--serif);letter-spacing:-.035em;color:#675477;margin:12px 0 20px}.intro-text,.section-heading>p:last-child{max-width:490px;margin:0 auto;color:#8c7d98;font:15px/1.9 var(--serif)}.signature{display:block;margin-top:30px;font:italic 20px var(--serif);color:#bb8fba}
+
+
+.cricle{
+    position: absolute;
+    top: 20px;
+    right: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0);
+    animation: scaleCricle 3s 3s forwards ease-in-out;
+}
+@keyframes scaleCricle {
+    0%{
+        transform: scale(0);
+    }
+    10%{
+        transform: scale(1.3);
+    }
+    20%{
+        transform: scale(0.7);
+    }
+    30%,100%{
+        transform: scale(1);
+    }
+
+}
+.text__cricle{
+    width: 100px;
+    height: 100px;
+    background-color: #ffb3ec;
+    border-radius: 50%;
+    border: 5px solid #252525;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: rotateCricle 5s linear infinite;
+    position: fixed;
+    top: 80px;
+    right: 35px;
+    
+}
+@keyframes rotateCricle{
+    to{
+        transform: rotate(360deg);
+    }
+}
+.text__cricle span{
+    top: 0%;
+    left: 50%;
+    position: absolute;
+    color: black;
+    transform: rotate(calc(var(--i) * 24deg));
+    transform-origin: 0 45px;
+    font-family: "Sriracha", cursive;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    font-weight: 300;
+}
+.fa-heart{
+    color: var(--color-heart);
+    filter: drop-shadow(0 0 3px var(--color-heart));
+    animation: scaleHeart 1s infinite linear;
+}
+.cricle .fa-heart{
+    position: absolute;
+    transform: scale(0.85);
+}
+@keyframes scaleHeart{
+    50%{
+        transform: scale(1.2);
+    }
+}
+
+
 .memories{
   padding-top:70px;padding-bottom:150px}
   .section-heading{
