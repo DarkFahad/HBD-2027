@@ -315,7 +315,8 @@ margin-top:35px
     grid-row: auto;
   } 
   .photo-placeholder{
-    height:310px
+    height:310 px;
+   aspect-ratio: 4/5;
   }
   .photo-placeholder{
     height:190px
