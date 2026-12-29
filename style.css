@@ -57,7 +57,7 @@
 /* Move birthday circle right on mobile only */
 @media (max-width: 760px) {
     .text__cricle {
-        right: 5px;
+        right: 0px;
     }
 }
 
